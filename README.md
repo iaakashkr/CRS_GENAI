@@ -1,5 +1,7 @@
 # CRS_GENAI (Natural Language to SQL Translation Engine)
 
+> ⚠️ Portfolio project. Not licensed for commercial use.
+
 CRS_GENAI is a modular, metadata-driven Natural Language to SQL (NL-to-SQL) translation engine. It is designed to interpret natural language questions about microfinance, loan, and financial metrics, generate accurate PostgreSQL queries matching the target database schema, execute them against a Supabase database, and return live structured results.
 
 ---
@@ -13,7 +15,7 @@ CRS_GENAI/
 ├── test_pipeline.py                # End-to-end pipeline test script
 ├── requirements.txt                # Third-party Python dependencies
 ├── .env                            # API Keys and database credentials (Git ignored)
-├── LICENSE                         # Open-source MIT License
+├── LICENSE                         # All rights reserved
 ├── crs_tables.csv                  # Reference table metadata descriptions
 ├── crs_columns.csv                 # Reference column metadata descriptions & instructions
 ├── crs_joining_instructions.csv    # Pairwise table joining rules matrix
@@ -143,4 +145,4 @@ By default, the server runs on `http://127.0.0.1:5000/`.
 
 ## 🛡️ License
 
-Distributed under the MIT License. See `LICENSE` for more information.
+© 2025-2026 Akash Kumar. All rights reserved. This code is shared for portfolio viewing only and may not be used, copied or modified, for commercial or any other purpose, without written permission. See `LICENSE`.
